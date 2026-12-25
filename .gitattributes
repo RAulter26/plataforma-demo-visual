@@ -1,0 +1,2 @@
+# Los archivos se publican sin tocar un solo byte: el service worker comprueba su huella SHA-256
+* -text
