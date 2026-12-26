@@ -1,0 +1,1 @@
+var e={crear:`registró`,editar:`editó`,reprogramar:`reprogramó`,cancelar:`canceló`,estado:`cambió el estado de`,presencia:`registró presencia en`};export{e as t};

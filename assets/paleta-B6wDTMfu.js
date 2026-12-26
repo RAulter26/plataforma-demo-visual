@@ -1,0 +1,1 @@
+import{fn as e}from"./index-CDe1zx8W.js";function t(){return[1,2,3,4,5].map(t=>e(`--pe-chart-${t}`))}export{t};
